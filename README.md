@@ -5,7 +5,7 @@
 
 - ✨ 𝙁𝙪𝙡𝙡𝙎𝙩𝙖𝙘𝙠 𝘿𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧
 - 🏙️ 𝙁𝙧𝙤𝙢 𝙇𝙖𝙝𝙤𝙧𝙚, 𝙋𝙖𝙠𝙞𝙨𝙩𝙖𝙣
-- 🎓 𝘿𝙤𝙞𝙣𝙜 𝘽𝙎𝘾𝙎
+- 🎓 **_Bachelours in computer scienece_**
 
 </details>
 
